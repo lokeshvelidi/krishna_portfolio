@@ -1,0 +1,9 @@
+/* src/index.css or src/tailwind.css */
+    @tailwind base;
+    @tailwind components;
+    @tailwind utilities;
+
+
+.clip-diagonal {
+  clip-path: polygon(0 30%, 100% 100%, 30% 100%);
+}
